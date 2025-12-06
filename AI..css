@@ -116,6 +116,7 @@ header.top .brand {
 .bottomright{
   display:flex;
   justify-content: end;
+  margin-left: 20px;
 }
 .OUR{
   display:flex;
