@@ -59,18 +59,20 @@ header.top .brand {
   margin-left: 60px;
   margin-top: 30px;
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: #754B39;
 }
 .rightword button{
   font-size: 12px;
   margin-right: 60px;
   margin-top: 30px;
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-  border: 1px solid black;
+  border: 1px solid #754B39;
   padding: 5px 10px;
   background-color:#FFFFFF;
+  color: #754B39;
 }
 .rightword button:hover{
-  background-color:black;
+  background-color: #754B39;
   color:#FFFFFF;
 }
 
@@ -105,39 +107,181 @@ header.top .brand {
   width: 800px;
   height: 200px;
   margin-top: 40px;
-  margin-left: 60px;
+  margin-left: 50px;
 }
 
 :root{
-  --size: 350px;
-  --fsize: 13px;
+  --size: 280px;
+  --fsize: 10px;
 }
 
 .bottomright{
   display:flex;
   justify-content: end;
-  margin-left: 20px;
+  margin-right: 80px;
+  color: #754B39;
 }
 .OUR{
   display:flex;
-  justify-content: end;
+  justify-content: start;
   width: var(--size);
-  font-size: var(--fsize);
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin-top: 37px;
 }
 .K{
   display:flex;
   justify-content: end;
   width: var(--size);
   font-size: var(--fsize);
+  margin-top: 10px;
 }
 .OUR2{
   display:flex;
   justify-content: end;
   width: var(--size);
   font-size: var(--fsize);
+  margin-top: 83px;
 }
 .KOUR{
   display:flex;
   justify-content: end;
   gap: 15px;
 }
+.KOUR2{
+    display: block;
+}
+
+.button2{
+  display: flex;
+  justify-content: end;
+  margin-top: 45px;
+  margin-right: 244px;
+}
+.button2 button{
+    font-size: 12px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  border: 1px solid #754B39;
+  padding: 5px 10px;
+  background-color:#FFFFFF;
+  color: #754B39;
+}
+.button2 button:hover{
+  background-color: #754B39;
+  color:#FFFFFF;
+}
+.THE2{
+  display: flex;
+  justify-content: start;
+  margin-top: 100px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin-left: 60px;
+  color: #754B39;
+}
+.Exp{
+  display: flex;
+  justify-content: end;
+  margin-top: 50px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin-left: 160px;
+  color: #754B39;
+}
+
+
+.events-grid {
+    display: flex;
+    width: 90%;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: 1fr; /* Tek kolon (üst üste) */
+    gap: 50px;
+    border-top: 1px solid #b0795f;
+    color: #754B39;
+}
+
+.event {
+    display: grid;
+    grid-template-columns: 1fr 300px; /* Sol boşluk + sağdaki resim */
+    align-items: center;
+    align-self: center;
+    padding: 18px 0;
+    border-bottom: 1px solid #b0795f;
+}
+.event img {
+  justify-self: end;
+  width: 210px;
+  height: 130px;
+  object-fit: cover;
+}
+#imgg{
+  border-bottom: none;
+}
+.event-text {
+    padding-left: 40px;
+    font-size: 12px;
+}
+
+.event-text h3 {
+    margin: 0 0 10px 0;
+    font-size: 12px;
+    font-weight: 100;
+}
+
+.event-text p {
+    max-width: 350px;
+    color: #5e5e5e;
+    line-height: 1.5;
+}
+
+/*-----------------------------------------------------*/
+ .scroll-wrapper {
+  display: flex;
+  justify-content: center;
+  background: #794a39;   
+  overflow: hidden;       
+  white-space: nowrap;
+  width: 100%;
+  padding: 3px 0;
+}
+
+.scroll-text {
+  display: flex;
+  justify-content: center;
+  display: inline-block;
+  animation: slide 10s linear infinite;  /* hız: 10s */
+}
+
+.scroll-text span {
+  color: white;
+  font-size: 13px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin-right: 40px;      /* yazılar arası boşluk */
+  font-weight: 300;
+}
+
+/* ANİMASYON */
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(100%); /* sola doğru kay */
+  }
+} 
+
+/*-----------------------------------------------------*/
+
+.video-section {
+  width: 100%;
+  height: 400px;
+  position: relative;
+  overflow: hidden;
+  margin-top: 70px;
+}
+
+.bg-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+ 
